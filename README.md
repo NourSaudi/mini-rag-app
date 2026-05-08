@@ -26,7 +26,6 @@ pip install -r requirments.txt
 
 ### setup the environment variables
 
-````bash
 ```bash
 cp .env.example .env
 ````
